@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mes vidéos magie · Miss Muse</title>
+<meta name="claude:search" content="Page de vente d'un guide numérique sur les vidéos de transformation au claquement de doigts et les vidéos Vrai vs IA. On voit des images de vraies vidéos, ce que contient le guide, et un bouton pour l'acheter. Fond prune foncé et rose néon, comme une page de lancement de produit. Miss Muse.">
+<meta name="description" content="Le guide pour faire toi aussi les vidéos qui font arrêter le scroll.">
+<meta property="og:title" content="Mes vidéos magie · Miss Muse">
+<meta property="og:description" content="Le guide pour faire toi aussi les vidéos qui font arrêter le scroll.">
+<meta property="og:image" content="https://missmuselashes-debug.github.io/videos-magie/img/ex4.jpg">
+<meta property="og:url" content="https://missmuselashes-debug.github.io/videos-magie/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a product launch page, in Salma's own voice, very few words
+   IDEA the reel itself: a strip of real frames, snap after snap, ending on VRAI
+   PICTURE four real phone frames in a row, with snaps between them
+   COLOUR Miss Muse: deep plum ground, neon pink accent, lavender text
+   TYPE Montserrat 800 + Montserrat 500
+   LAYOUT title and button across the top, the strip full width below; on phone the strip scrolls sideways */
+:root{color-scheme:dark;--bg:#1a0b22;--bg2:#24112f;--card:#2c1638;--ink:#fbf4fd;--soft:#d6c6de;--pink:#ff5aa8;--lav:#f3e6ff;--line:#40235e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(5vw,16px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:18px;letter-spacing:-.01em}
+.logo b{color:var(--pink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border-radius:999px;background:var(--pink);color:#1a0b22;font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap;box-shadow:0 0 0 0 rgba(255,90,168,.5);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.btn.sm{min-height:44px;padding:10px 18px;font-size:15px}
+.price{font-variant-numeric:tabular-nums}
+.hero{text-align:left}
+.hero h1{font-size:clamp(40px,7vw,76px);line-height:1.02;letter-spacing:-.03em;margin:0 0 14px;font-weight:800;text-wrap:balance}
+.hero p{font-size:clamp(17px,2vw,21px);color:var(--soft);margin:0 0 26px;max-width:34ch}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 40px;margin-bottom:clamp(28px,4vw,48px)}
+.buy{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.buy small{color:var(--soft);font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,2vw,22px);position:relative}
+.fr{position:relative;border-radius:22px;aspect-ratio:9/16;background:var(--card);border:1px solid var(--line)}
+.fr img{width:100%;height:100%;object-fit:cover;border-radius:21px}
+.tag{position:absolute;top:12px;left:12px;padding:5px 12px;border-radius:999px;font-weight:800;font-size:13px;background:rgba(26,11,34,.82);color:var(--lav)}
+.fr.vrai{border:3px solid var(--pink);box-shadow:0 0 40px rgba(255,90,168,.35)}
+.fr.vrai img{border-radius:19px}
+.fr.vrai .tag{background:var(--pink);color:#1a0b22}
+.snap{position:absolute;top:50%;right:calc(-1 * clamp(10px,2vw,22px) / 2);transform:translate(50%,-50%);z-index:2;width:44px;height:44px;border-radius:50%;background:var(--pink);display:grid;place-items:center;box-shadow:0 0 0 6px var(--bg)}
+.snap svg{width:22px;height:22px}
+.fr:last-child .snap{display:none}
+.cap{margin-top:14px;color:var(--soft);font-size:15px}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 28px;font-weight:800;text-wrap:balance}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:18px;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;align-items:center}
+.ex .pair{display:grid;grid-template-columns:1fr;gap:8px}
+.ex img{border-radius:16px;aspect-ratio:9/16;object-fit:cover;width:100%}
+.ex h3{font-size:22px;line-height:1.15;margin:0 0 8px;font-weight:800}
+.ex p{margin:0;color:var(--soft)}
+.alt{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;gap:14px;align-items:center;font-weight:700;font-size:17px;line-height:1.25}
+.ic{flex:none;width:44px;height:44px;border-radius:14px;background:rgba(255,90,168,.14);display:grid;place-items:center}
+.ic svg{width:24px;height:24px;stroke:var(--pink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.st{position:relative;padding:26px 22px 22px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.st .n{width:46px;height:46px;border-radius:50%;background:var(--pink);color:#1a0b22;font-weight:800;font-size:20px;display:grid;place-items:center;margin-bottom:14px}
+.st h3{margin:0 0 6px;font-size:20px;line-height:1.2;font-weight:800}
+.st p{margin:0;color:var(--soft);font-size:15px}
+.howcta{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.howcta>span{color:var(--soft);font-size:15px}
+.faq{display:grid;gap:10px;max-width:760px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:0 20px}
+summary{cursor:pointer;list-style:none;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--pink);font-size:26px;font-weight:600}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--soft)}
+.final{text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(255,90,168,.22),transparent 65%),var(--bg)}
+.final h2{margin-bottom:10px}
+.final p{color:var(--soft);margin:0 0 26px}
+.final .buy{align-items:center}
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--soft);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,90,168,.55)}70%{box-shadow:0 0 0 16px rgba(255,90,168,0)}100%{box-shadow:0 0 0 0 rgba(255,90,168,0)}}
+.btn.go{animation:pulse 2.4s infinite}
+@media (prefers-reduced-motion:reduce){.btn.go{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+@media (max-width:600px){
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * max(5vw,16px));padding:0 max(5vw,16px) 6px;gap:14px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.fr{flex:0 0 46vw;scroll-snap-align:start}
+.snap{right:-7px;width:38px;height:38px}
+.steps{grid-template-columns:1fr}
+.grid{grid-template-columns:1fr}
+.ex{grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:14px;padding:14px}
+.ex h3{font-size:19px}
+.top{align-items:flex-start}
+nav .btn.sm{padding:10px 14px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Miss <b>Muse</b></div>
+  <a class="btn sm" href="https://buy.stripe.com/5kQeVf64LaOc3d80Q1bQY02" target="_blank" rel="noopener">Je le veux · <span class="price">47 $</span></a>
+</nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Mes vidéos magie</h1>
+        <p>Le guide pour faire toi aussi les vidéos qui font arrêter le scroll.</p>
+      </div>
+      <div class="buy">
+        <a class="btn go" href="https://buy.stripe.com/5kQeVf64LaOc3d80Q1bQY02" target="_blank" rel="noopener">Je le veux · <span class="price">47 $</span></a>
+        <small>Accès tout de suite après le paiement</small>
+      </div>
+    </div>
+
+    <div class="strip" aria-label="Images d'une de mes vidéos">
+      <figure class="fr" style="margin:0"><img src="img/ex1.jpg" alt="Moi avec un serpent autour du cou"><span class="tag">IA</span><span class="snap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#1a0b22"/></svg></span></figure>
+      <figure class="fr" style="margin:0"><img src="img/ex2.jpg" alt="Moi avec une perruche sur la tête"><span class="tag">IA</span><span class="snap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#1a0b22"/></svg></span></figure>
+      <figure class="fr" style="margin:0"><img src="img/ex3.jpg" alt="Moi avec un hérisson dans la main"><span class="tag">IA</span><span class="snap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#1a0b22"/></svg></span></figure>
+      <figure class="fr vrai" style="margin:0"><img src="img/ex4.jpg" alt="Moi avec ma colle Miss Muse dans la main"><span class="tag">VRAI</span></figure>
+    </div>
+    <div class="cap">Un claquement de doigts, et tout change. À la fin, c'est mon vrai produit.</div>
+  </div>
+</header>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Les 2 vidéos que tu vas savoir faire</h2>
+    <div class="two">
+      <div class="ex">
+        <div class="pair"><img src="img/ex1.jpg" alt=""></div>
+        <div>
+          <h3>Le claquement de doigts</h3>
+          <p>Ta tenue, l'objet dans ta main ou le décor change à chaque snap. Et la vidéo finit sur ton produit.</p>
+        </div>
+      </div>
+      <div class="ex">
+        <div class="pair"><img src="img/split.jpg" alt=""></div>
+        <div>
+          <h3>Vrai vs IA</h3>
+          <p>La même scène en haut et en bas. Tes abonnées doivent deviner laquelle est vraie.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Dans le guide</h2>
+    <div class="grid">
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>Étape par étape, de A à Z</div>
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></svg></span>Mes prompts à copier-coller</div>
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></span>Mes réglages exacts</div>
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>2 exemples réels avec mes images</div>
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8M16 8l-8 8"/></svg></span>Les erreurs à éviter</div>
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></span>Ma checklist avant de poster</div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="comment">
+  <div class="wrap">
+    <h2>Comment l'avoir</h2>
+    <div class="steps">
+      <div class="st"><div class="n">1</div><h3>Clique sur « Je le veux »</h3><p>Tu arrives sur la page de paiement.</p></div>
+      <div class="st"><div class="n">2</div><h3>Paie 47 $</h3><p>Par carte, Apple Pay ou Google Pay. Paiement sécurisé par Stripe.</p></div>
+      <div class="st"><div class="n">3</div><h3>Ton guide s'ouvre</h3><p>Direct après le paiement. Ajoute-le à tes favoris pour le garder.</p></div>
+    </div>
+    <div class="howcta">
+      <a class="btn" href="https://buy.stripe.com/5kQeVf64LaOc3d80Q1bQY02" target="_blank" rel="noopener">Je le veux · <span class="price">47 $</span></a>
+      <span>Ça se lit sur ton téléphone.</span>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Faut-il savoir faire du montage ?</summary><p>Non. Je te montre chaque clic, même si tu n'as jamais monté une vidéo.</p></details>
+      <details><summary>Je peux le faire juste avec mon téléphone ?</summary><p>Oui. Je fais toutes mes vidéos avec mon téléphone.</p></details>
+      <details><summary>Ça marche pour quel genre d'entreprise ?</summary><p>Toutes celles qui ont un produit ou un service à montrer : cils, ongles, coiffure, esthétique, boutique.</p></details>
+      <details><summary>Quand est-ce que je reçois le guide ?</summary><p>Tout de suite. Après le paiement, tu arrives directement sur ton guide.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <h2>Fais ta première vidéo magie aujourd'hui</h2>
+    <p>Le guide complet, accès immédiat.</p>
+    <div class="buy">
+      <a class="btn go" href="https://buy.stripe.com/5kQeVf64LaOc3d80Q1bQY02" target="_blank" rel="noopener">Je le veux · <span class="price">47 $</span></a>
+      <small>Paiement sécurisé par Stripe</small>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Miss Muse · Montréal</span>
+  <span>© 2026 Miss Muse</span>
+</footer>
+
+</body>
+</html>
